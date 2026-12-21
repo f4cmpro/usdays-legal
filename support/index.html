@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UsDays — Hỗ trợ / Support</title>
+  <meta name="description" content="Trang hỗ trợ chính thức của ứng dụng UsDays trên Android và iOS.">
+  <link rel="icon" type="image/png" href="../assets/app-icon.png">
+  <style>
+    :root {
+      --primary: #B54900;
+      --surface: #FFF8F5;
+      --surface-low: #FFF1EB;
+      --surface-card: #FFFFFF;
+      --on-surface: #231915;
+      --on-surface-variant: #53433C;
+      --secondary: #775748;
+      --outline-variant: #D8C2B8;
+      --sky-top: #FFEDE0;
+      --sky-bot: #FFDEC7;
+      --serif: "New York", ui-serif, Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--sans); background: var(--surface); color: var(--on-surface); line-height: 1.72; -webkit-font-smoothing: antialiased; }
+    .hero { background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-bot) 100%); border-bottom: 1px solid var(--outline-variant); padding: 40px 20px 36px; }
+    .container { max-width: 780px; margin: 0 auto; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--on-surface); }
+    .brand img { width: 44px; height: 44px; border-radius: 11px; box-shadow: 0 6px 16px rgba(158, 63, 12, 0.18), 0 0 0 1px rgba(255, 255, 255, 0.85); }
+    .brand-name { font-family: var(--serif); font-size: 24px; letter-spacing: -0.4px; }
+    .controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .nav-link { font-size: 13.5px; font-weight: 500; color: var(--secondary); text-decoration: none; padding: 7px 12px; border-radius: 999px; }
+    .nav-link:hover { background: rgba(255, 255, 255, 0.6); color: var(--primary); }
+    .lang-switch { display: inline-flex; background: rgba(255, 255, 255, 0.72); border: 1px solid var(--outline-variant); border-radius: 999px; padding: 3px; }
+    .lang-btn { border: 0; background: transparent; color: var(--on-surface-variant); font: inherit; font-size: 12.5px; font-weight: 600; padding: 6px 13px; border-radius: 999px; cursor: pointer; }
+    .lang-btn.active { background: var(--primary); color: #FFFFFF; }
+    .eyebrow { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: 1.8px; text-transform: uppercase; color: var(--primary); margin-bottom: 10px; }
+    h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(30px, 5vw, 40px); line-height: 1.15; letter-spacing: -0.8px; margin-bottom: 10px; }
+    .hero-meta { font-size: 14.5px; color: var(--on-surface-variant); }
+    main { padding: 36px 20px 64px; }
+    section { background: var(--surface-card); border: 1px solid rgba(216, 194, 184, 0.7); border-radius: 18px; padding: 24px 26px; margin-bottom: 18px; }
+    h2 { font-family: var(--serif); font-weight: 400; font-size: 22px; margin-bottom: 12px; }
+    h3 { font-size: 15.5px; font-weight: 600; color: var(--on-surface); margin: 16px 0 6px; }
+    p { font-size: 15px; color: var(--on-surface-variant); margin-bottom: 10px; }
+    .cta-btn { display: inline-block; margin-top: 8px; padding: 12px 22px; border-radius: 999px; background: var(--primary); color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14.5px; }
+    footer { border-top: 1px solid var(--outline-variant); padding: 26px 20px 40px; text-align: center; font-size: 13px; color: var(--on-surface-variant); }
+    footer a { color: var(--secondary); margin: 0 8px; }
+    [data-lang] { display: none; }
+    html[lang="vi"] [data-lang="vi"] { display: block; }
+    html[lang="en"] [data-lang="en"] { display: block; }
+    html[lang="vi"] span[data-lang="vi"] { display: inline; }
+    html[lang="en"] span[data-lang="en"] { display: inline; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="topbar">
+        <a class="brand" href="../">
+          <img src="../assets/app-icon.png" alt="UsDays App Icon">
+          <span class="brand-name">UsDays</span>
+        </a>
+        <div class="controls">
+          <a class="nav-link" href="../">
+            <span data-lang="vi">Quyền riêng tư</span>
+            <span data-lang="en">Privacy Policy</span>
+          </a>
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
+            <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+          </div>
+        </div>
+      </div>
+      <div data-lang="vi">
+        <div class="eyebrow">HỖ TRỢ NGƯỜI DÙNG</div>
+        <h1>Chúng mình luôn sẵn sàng<br>lắng nghe bạn.</h1>
+        <p class="hero-meta">Cần trợ giúp với UsDays hoặc có góp ý? Hãy gửi email cho nhà phát triển bất cứ lúc nào.</p>
+      </div>
+      <div data-lang="en">
+        <div class="eyebrow">APP SUPPORT</div>
+        <h1>We’re here to help<br>whenever you need us.</h1>
+        <p class="hero-meta">Have a question, bug report, or feedback about UsDays? Reach out anytime.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div data-lang="vi">
+      <section>
+        <h2>Liên hệ trực tiếp</h2>
+        <p>Email hỗ trợ chính thức cho ứng dụng <strong>UsDays</strong> (Android &amp; iOS):</p>
+        <a class="cta-btn" href="mailto:tudlt3108@gmail.com?subject=UsDays%20Support">tudlt3108@gmail.com</a>
+      </section>
+      <section>
+        <h2>Câu hỏi thường gặp</h2>
+        <h3>Ảnh gốc trong máy có bị xóa khi mình xóa một trang Album không?</h3>
+        <p>Không. UsDays lưu bản sao riêng trong bộ nhớ ứng dụng, vì vậy ảnh gốc trong thư viện thiết bị của bạn luôn được giữ nguyên.</p>
+        <h3>Dữ liệu của mình được lưu ở đâu?</h3>
+        <p>Toàn bộ ngày kỷ niệm, ảnh và ghi chép hiện được lưu cục bộ ngay trên thiết bị của bạn. Xem chi tiết tại <a href="../">Chính sách Quyền riêng tư</a>.</p>
+      </section>
+    </div>
+
+    <div data-lang="en">
+      <section>
+        <h2>Direct Contact</h2>
+        <p>Official support email for <strong>UsDays</strong> (Android &amp; iOS):</p>
+        <a class="cta-btn" href="mailto:tudlt3108@gmail.com?subject=UsDays%20Support">tudlt3108@gmail.com</a>
+      </section>
+      <section>
+        <h2>Frequently Asked Questions</h2>
+        <h3>Are my original photos deleted if I delete an Album page?</h3>
+        <p>No. UsDays stores its own local copy inside app storage, so the original photos in your device gallery remain untouched.</p>
+        <h3>Where is my data stored?</h3>
+        <p>Your start date, photos, and reflections are stored locally on your device. Read more in our <a href="../#en">Privacy Policy</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 UsDays (tudlt). <a href="../">Privacy Policy</a> &middot; <a href="./">Support</a> &middot; <a href="mailto:tudlt3108@gmail.com">tudlt3108@gmail.com</a></p>
+    </div>
+  </footer>
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('vi')) setLang('en');
+  </script>
+</body>
+</html>

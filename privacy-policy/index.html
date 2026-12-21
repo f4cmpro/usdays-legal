@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UsDays — Chính sách Quyền riêng tư / Privacy Policy</title>
+  <meta name="description" content="Chính sách Quyền riêng tư (Privacy Policy) chính thức của ứng dụng UsDays trên Android và iOS.">
+  <link rel="icon" type="image/png" href="../assets/app-icon.png">
+  <style>
+    :root {
+      --primary: #B54900;
+      --primary-container: #FFDBCB;
+      --on-primary-container: #361000;
+      --secondary: #775748;
+      --surface: #FFF8F5;
+      --surface-low: #FFF1EB;
+      --surface-card: #FFFFFF;
+      --on-surface: #231915;
+      --on-surface-variant: #53433C;
+      --outline-variant: #D8C2B8;
+      --sky-top: #FFEDE0;
+      --sky-bot: #FFDEC7;
+      --serif: "New York", ui-serif, Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--sans);
+      background: var(--surface);
+      color: var(--on-surface);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-bot) 100%);
+      border-bottom: 1px solid var(--outline-variant);
+      padding: 40px 20px 36px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--on-surface);
+    }
+
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      box-shadow: 0 6px 16px rgba(158, 63, 12, 0.18), 0 0 0 1px rgba(255, 255, 255, 0.85);
+    }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 24px;
+      letter-spacing: -0.4px;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--secondary);
+      text-decoration: none;
+      padding: 7px 12px;
+      border-radius: 999px;
+      transition: background 0.15s ease;
+    }
+
+    .nav-link:hover {
+      background: rgba(255, 255, 255, 0.6);
+      color: var(--primary);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid var(--outline-variant);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--on-surface-variant);
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(30px, 5vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.8px;
+      margin-bottom: 12px;
+    }
+
+    .hero-meta {
+      font-size: 14px;
+      color: var(--on-surface-variant);
+    }
+
+    main {
+      padding: 36px 20px 64px;
+    }
+
+    .summary-card {
+      background: var(--surface-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 32px;
+    }
+
+    .summary-card strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 18px;
+      font-weight: 400;
+      color: var(--on-primary-container);
+      margin-bottom: 8px;
+    }
+
+    .summary-card p {
+      font-size: 14.5px;
+      color: var(--on-surface-variant);
+    }
+
+    section {
+      background: var(--surface-card);
+      border: 1px solid rgba(216, 194, 184, 0.7);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 16px rgba(119, 87, 72, 0.04);
+    }
+
+    h2 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 22px;
+      line-height: 1.25;
+      color: var(--on-surface);
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--on-surface-variant);
+      margin-bottom: 12px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+      color: var(--on-surface-variant);
+      font-size: 15px;
+    }
+
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+
+    a {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .contact-box {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: var(--surface-low);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-top: 12px;
+      font-size: 14.5px;
+    }
+
+    footer {
+      border-top: 1px solid var(--outline-variant);
+      padding: 26px 20px 40px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--on-surface-variant);
+    }
+
+    footer a { color: var(--secondary); margin: 0 8px; }
+
+    [data-lang] { display: none; }
+    html[lang="vi"] [data-lang="vi"] { display: block; }
+    html[lang="en"] [data-lang="en"] { display: block; }
+    html[lang="vi"] span[data-lang="vi"] { display: inline; }
+    html[lang="en"] span[data-lang="en"] { display: inline; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="topbar">
+        <a class="brand" href="../">
+          <img src="../assets/app-icon.png" alt="UsDays App Icon">
+          <span class="brand-name">UsDays</span>
+        </a>
+        <div class="controls">
+          <a class="nav-link" href="../support/">
+            <span data-lang="vi">Hỗ trợ</span>
+            <span data-lang="en">Support</span>
+          </a>
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
+            <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+          </div>
+        </div>
+      </div>
+
+      <div data-lang="vi">
+        <div class="eyebrow">CHÍNH SÁCH QUYỀN RIÊNG TƯ</div>
+        <h1>Quyền riêng tư của hai bạn<br>luôn được đặt lên hàng đầu.</h1>
+        <p class="hero-meta">Ứng dụng <strong>UsDays</strong> (Android &amp; iOS) · Nhà phát triển: <strong>tudlt</strong> · Hiệu lực từ: <strong>21/12/2026</strong></p>
+      </div>
+
+      <div data-lang="en">
+        <div class="eyebrow">PRIVACY POLICY</div>
+        <h1>Your private space,<br>kept strictly yours.</h1>
+        <p class="hero-meta">Application: <strong>UsDays</strong> (Android &amp; iOS) · Developer: <strong>tudlt</strong> · Effective Date: <strong>December 21, 2026</strong></p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- VIETNAMESE CONTENT -->
+    <div data-lang="vi">
+      <div class="summary-card">
+        <strong>Tóm tắt ngắn gọn</strong>
+        <p>UsDays được thiết kế theo hướng riêng tư và lưu trữ cục bộ (local-first). Toàn bộ ngày kỷ niệm, tên hiển thị, ảnh đại diện, hình nền, ảnh Polaroid và các ghi chép trong Album đều được lưu ngay trên thiết bị của bạn. Chúng tôi không thu thập, không bán và không chia sẻ dữ liệu cá nhân của bạn cho bên thứ ba.</p>
+      </div>
+
+      <section>
+        <h2>1. Dữ liệu bạn tạo trong ứng dụng</h2>
+        <p>Khi sử dụng UsDays, bạn có thể tự nguyện nhập hoặc chọn các nội dung sau để cá nhân hóa trải nghiệm:</p>
+        <ul>
+          <li><strong>Thông tin đếm ngày yêu (Love Counter):</strong> Ngày bắt đầu, tên hiển thị của hai bạn, tùy chọn câu nói mỗi ngày, chủ đề nền, ảnh đại diện và ảnh nền tùy chỉnh.</li>
+          <li><strong>Album kỷ niệm (Albums):</strong> Tiêu đề kỷ niệm, ngày kỷ niệm, ảnh Polaroid đã chọn, ghi chú ngắn trên ảnh, dòng hồi tưởng (<em>Điều còn nhớ</em>) và các bản nháp đang viết.</li>
+        </ul>
+        <p>Tất cả dữ liệu trên được lưu trữ trực tiếp trong cơ sở dữ liệu cục bộ (SQLite/Room) và bộ nhớ riêng tư của ứng dụng ngay trên thiết bị của bạn. Ứng dụng hiện không tự động tải dữ liệu này lên máy chủ bên ngoài.</p>
+      </section>
+
+      <section>
+        <h2>2. Quyền truy cập thiết bị</h2>
+        <ul>
+          <li><strong>Thư viện ảnh / Bộ chọn ảnh hệ thống:</strong> Chỉ được sử dụng khi bạn chủ động chọn ảnh để đặt ảnh đại diện, ảnh nền màn hình chính hoặc thêm ảnh vào trang Album. Ảnh bạn chọn được sao chép vào vùng lưu trữ cục bộ của UsDays; ảnh gốc trong thư viện thiết bị của bạn không bao giờ bị chỉnh sửa hay xóa.</li>
+          <li><strong>Tác vụ nền cục bộ:</strong> Chỉ phục vụ hoạt động ổn định của ứng dụng theo cơ chế hệ điều hành Android/iOS, không thu thập vị trí và không theo dõi hoạt động người dùng.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Không quảng cáo &amp; Không theo dõi bên thứ ba</h2>
+        <p>UsDays không tích hợp SDK quảng cáo, không theo dõi người dùng xuyên ứng dụng (cross-app tracking), không thu thập mã định danh quảng cáo (IDFA / Advertising ID) và không bán hay chia sẻ dữ liệu với bất kỳ bên thứ ba nào.</p>
+      </section>
+
+      <section>
+        <h2>4. Quyền kiểm soát &amp; Xóa dữ liệu</h2>
+        <p>Bạn toàn quyền quản lý dữ liệu của mình bất cứ lúc nào:</p>
+        <ul>
+          <li>Chỉnh sửa hoặc xóa từng trang kỷ niệm, ghi chép <em>Điều còn nhớ</em>, bản nháp, ảnh đại diện hoặc hình nền ngay trong ứng dụng. Khi xóa một kỷ niệm, bản sao ảnh trong UsDays sẽ bị xóa nhưng ảnh gốc trên thiết bị vẫn được giữ nguyên.</li>
+          <li>Xóa toàn bộ dữ liệu ứng dụng trong phần Cài đặt thiết bị hoặc gỡ cài đặt UsDays để xóa vĩnh viễn toàn bộ dữ liệu cục bộ.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Quyền riêng tư của trẻ em</h2>
+        <p>UsDays không hướng tới trẻ em dưới 13 tuổi và không cố ý thu thập thông tin cá nhân từ trẻ em. Nếu bạn là phụ huynh hoặc người giám hộ và có thắc mắc liên quan, vui lòng liên hệ với chúng tôi qua email bên dưới.</p>
+      </section>
+
+      <section>
+        <h2>6. Thay đổi đối với Chính sách Quyền riêng tư</h2>
+        <p>Chúng tôi có thể cập nhật Chính sách Quyền riêng tư này khi ra mắt các tính năng mới (ví dụ: tính năng đồng bộ đám mây tùy chọn trong tương lai). Mọi thay đổi sẽ được công bố rõ ràng tại trang này kèm ngày hiệu lực mới trước khi áp dụng.</p>
+      </section>
+
+      <section>
+        <h2>7. Thông tin liên hệ</h2>
+        <p>Nếu bạn có bất kỳ câu hỏi hoặc yêu cầu nào liên quan đến quyền riêng tư của ứng dụng <strong>UsDays</strong>, vui lòng liên hệ:</p>
+        <div class="contact-box">
+          <div><strong>Ứng dụng:</strong> UsDays (<code>com.tudlt.usdays</code>)</div>
+          <div><strong>Nhà phát triển:</strong> tudlt</div>
+          <div><strong>Email hỗ trợ &amp; quyền riêng tư:</strong> <a href="mailto:tudlt3108@gmail.com">tudlt3108@gmail.com</a></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ENGLISH CONTENT -->
+    <div data-lang="en">
+      <div class="summary-card">
+        <strong>At a glance</strong>
+        <p>UsDays is built to be private and local-first. Your anniversary date, display names, avatar photos, custom wallpaper, Polaroid album pages, and reflections are stored directly on your device. We do not collect, sell, or share your personal data with third parties.</p>
+      </div>
+
+      <section>
+        <h2>1. Information You Create in the App</h2>
+        <p>When you use UsDays, you may voluntarily provide or select content to personalize your space:</p>
+        <ul>
+          <li><strong>Love Counter:</strong> Your start date, display names, daily quote preference, background theme, avatar photos, and optional custom Home screen photo.</li>
+          <li><strong>Memory Albums:</strong> Memory titles and dates, selected Polaroid photos, short photo notes, reflections, and saved drafts.</li>
+        </ul>
+        <p>All of this content is stored locally in the app’s private database (SQLite/Room) and app-private file storage on your device. In the current version, UsDays does not automatically upload your personal content to external servers.</p>
+      </section>
+
+      <section>
+        <h2>2. Device Permissions</h2>
+        <ul>
+          <li><strong>Photo Library / System Photo Picker:</strong> Accessed only when you explicitly pick photos for avatars, a custom Home background, or Album memory pages. Chosen photos are copied into UsDays’s private local storage; original photos in your device gallery are never modified or deleted.</li>
+          <li><strong>Local Background Processing:</strong> Used strictly for standard OS-managed local app maintenance; UsDays does not track your location or background activity.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. No Advertising &amp; No Third-Party Tracking</h2>
+        <p>UsDays does not include third-party advertising SDKs, does not perform cross-app tracking, does not collect advertising identifiers (IDFA / Advertising ID), and does not sell, rent, or trade user data to any third party.</p>
+      </section>
+
+      <section>
+        <h2>4. Data Retention &amp; Deletion</h2>
+        <p>You remain in full control of your data at all times:</p>
+        <ul>
+          <li>Edit or delete individual memories, reflections, drafts, avatars, or custom backgrounds directly inside UsDays. Deleting a memory removes its app-stored copies while keeping your original device photos intact.</li>
+          <li>Clear app data in your device settings or uninstall UsDays to permanently remove all locally stored app data.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Children’s Privacy</h2>
+        <p>UsDays is not directed to children under the age of 13, and we do not knowingly collect personal information from children. If you are a parent or guardian and have any concerns, please contact us using the email below.</p>
+      </section>
+
+      <section>
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time as we introduce new features (such as optional cloud backup or sync in future releases). Any updates will be posted on this page with an updated effective date before taking effect.</p>
+      </section>
+
+      <section>
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions or requests regarding privacy in <strong>UsDays</strong>, please reach out to us:</p>
+        <div class="contact-box">
+          <div><strong>App:</strong> UsDays (<code>com.tudlt.usdays</code>)</div>
+          <div><strong>Developer:</strong> tudlt</div>
+          <div><strong>Privacy &amp; Support Email:</strong> <a href="mailto:tudlt3108@gmail.com">tudlt3108@gmail.com</a></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 UsDays (tudlt). <a href="../">Privacy Policy</a> &middot; <a href="../support/">Support</a> &middot; <a href="mailto:tudlt3108@gmail.com">tudlt3108@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      if (history.replaceState) {
+        history.replaceState(null, '', '#' + lang);
+      }
+    }
+    (function initLang() {
+      var hash = (location.hash || '').replace('#', '').toLowerCase();
+      if (hash === 'en' || hash === 'vi') {
+        setLang(hash);
+      } else if (navigator.language && !navigator.language.toLowerCase().startsWith('vi')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
