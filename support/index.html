@@ -66,6 +66,10 @@
             <span data-lang="vi">Quyền riêng tư</span>
             <span data-lang="en">Privacy Policy</span>
           </a>
+          <a class="nav-link" href="../child-safety/">
+            <span data-lang="vi">An toàn Trẻ em</span>
+            <span data-lang="en">Child Safety</span>
+          </a>
           <div class="lang-switch" role="group" aria-label="Language switcher">
             <button type="button" class="lang-btn active" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
             <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
@@ -98,6 +102,8 @@
         <p>Không. UsDays lưu bản sao riêng trong bộ nhớ ứng dụng, vì vậy ảnh gốc trong thư viện thiết bị của bạn luôn được giữ nguyên.</p>
         <h3>Dữ liệu của mình được lưu ở đâu?</h3>
         <p>Toàn bộ ngày kỷ niệm, ảnh và ghi chép hiện được lưu cục bộ ngay trên thiết bị của bạn. Xem chi tiết tại <a href="../">Chính sách Quyền riêng tư</a>.</p>
+        <h3>Báo cáo vi phạm hoặc vấn đề An toàn Trẻ em (CSAE / CSAM) ở đâu?</h3>
+        <p>Xem <a href="../child-safety/">Tiêu chuẩn An toàn Trẻ em</a> hoặc gửi báo cáo trực tiếp tới <a href="mailto:tudlt3108@gmail.com?subject=UsDays%20Child%20Safety%20Report">tudlt3108@gmail.com</a> để được xử lý ưu tiên ngay lập tức.</p>
       </section>
     </div>
 
@@ -113,13 +119,15 @@
         <p>No. UsDays stores its own local copy inside app storage, so the original photos in your device gallery remain untouched.</p>
         <h3>Where is my data stored?</h3>
         <p>Your start date, photos, and reflections are stored locally on your device. Read more in our <a href="../#en">Privacy Policy</a>.</p>
+        <h3>How do I report a safety issue or Child Safety (CSAE / CSAM) concern?</h3>
+        <p>Review our <a href="../child-safety/#en">Child Safety Standards</a> or email our designated contact directly at <a href="mailto:tudlt3108@gmail.com?subject=UsDays%20Child%20Safety%20Report">tudlt3108@gmail.com</a> for immediate priority review.</p>
       </section>
     </div>
   </main>
 
   <footer>
     <div class="container">
-      <p>&copy; 2026 UsDays (tudlt). <a href="../">Privacy Policy</a> &middot; <a href="./">Support</a> &middot; <a href="mailto:tudlt3108@gmail.com">tudlt3108@gmail.com</a></p>
+      <p>&copy; 2026 UsDays (tudlt). <a href="../">Privacy Policy</a> &middot; <a href="../child-safety/">Child Safety Standards</a> &middot; <a href="./">Support</a> &middot; <a href="mailto:tudlt3108@gmail.com">tudlt3108@gmail.com</a></p>
     </div>
   </footer>
   <script>
@@ -127,8 +135,18 @@
       document.documentElement.lang = lang;
       document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      if (history.replaceState) {
+        history.replaceState(null, '', '#' + lang);
+      }
     }
-    if (navigator.language && !navigator.language.toLowerCase().startsWith('vi')) setLang('en');
+    (function initLang() {
+      var hash = (location.hash || '').replace('#', '').toLowerCase();
+      if (hash === 'en' || hash === 'vi') {
+        setLang(hash);
+      } else if (navigator.language && !navigator.language.toLowerCase().startsWith('vi')) {
+        setLang('en');
+      }
+    })();
   </script>
 </body>
 </html>

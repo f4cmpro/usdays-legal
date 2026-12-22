@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UsDays — Tiêu chuẩn An toàn Trẻ em / Child Safety Standards</title>
+  <meta name="description" content="Tiêu chuẩn An toàn Trẻ em và Chính sách Không khoan nhượng đối với CSAE/CSAM (Child Safety Standards) của ứng dụng UsDays trên Android và iOS.">
+  <link rel="icon" type="image/png" href="../assets/app-icon.png">
+  <style>
+    :root {
+      --primary: #B54900;
+      --primary-container: #FFDBCB;
+      --on-primary-container: #361000;
+      --secondary: #775748;
+      --surface: #FFF8F5;
+      --surface-low: #FFF1EB;
+      --surface-card: #FFFFFF;
+      --on-surface: #231915;
+      --on-surface-variant: #53433C;
+      --outline-variant: #D8C2B8;
+      --sky-top: #FFEDE0;
+      --sky-bot: #FFDEC7;
+      --serif: "New York", ui-serif, Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--sans);
+      background: var(--surface);
+      color: var(--on-surface);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-bot) 100%);
+      border-bottom: 1px solid var(--outline-variant);
+      padding: 40px 20px 36px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--on-surface);
+    }
+
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      box-shadow: 0 6px 16px rgba(158, 63, 12, 0.18), 0 0 0 1px rgba(255, 255, 255, 0.85);
+    }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 24px;
+      letter-spacing: -0.4px;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--secondary);
+      text-decoration: none;
+      padding: 7px 12px;
+      border-radius: 999px;
+      transition: background 0.15s ease;
+    }
+
+    .nav-link:hover {
+      background: rgba(255, 255, 255, 0.6);
+      color: var(--primary);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid var(--outline-variant);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--on-surface-variant);
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(30px, 5vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.8px;
+      margin-bottom: 12px;
+    }
+
+    .hero-meta {
+      font-size: 14px;
+      color: var(--on-surface-variant);
+    }
+
+    main {
+      padding: 36px 20px 64px;
+    }
+
+    .summary-card {
+      background: var(--surface-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 32px;
+    }
+
+    .summary-card strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 18px;
+      font-weight: 400;
+      color: var(--on-primary-container);
+      margin-bottom: 8px;
+    }
+
+    .summary-card p {
+      font-size: 14.5px;
+      color: var(--on-surface-variant);
+    }
+
+    section {
+      background: var(--surface-card);
+      border: 1px solid rgba(216, 194, 184, 0.7);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 16px rgba(119, 87, 72, 0.04);
+    }
+
+    h2 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 22px;
+      line-height: 1.25;
+      color: var(--on-surface);
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--on-surface-variant);
+      margin-bottom: 12px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+      color: var(--on-surface-variant);
+      font-size: 15px;
+    }
+
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+
+    a {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 11px 20px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .contact-box {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: var(--surface-low);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-top: 12px;
+      font-size: 14.5px;
+    }
+
+    footer {
+      border-top: 1px solid var(--outline-variant);
+      padding: 26px 20px 40px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--on-surface-variant);
+    }
+
+    footer a { color: var(--secondary); margin: 0 8px; }
+
+    [data-lang] { display: none; }
+    html[lang="vi"] [data-lang="vi"] { display: block; }
+    html[lang="en"] [data-lang="en"] { display: block; }
+    html[lang="vi"] span[data-lang="vi"] { display: inline; }
+    html[lang="en"] span[data-lang="en"] { display: inline; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="topbar">
+        <a class="brand" href="../">
+          <img src="../assets/app-icon.png" alt="UsDays App Icon">
+          <span class="brand-name">UsDays</span>
+        </a>
+        <div class="controls">
+          <a class="nav-link" href="../privacy-policy/">
+            <span data-lang="vi">Quyền riêng tư</span>
+            <span data-lang="en">Privacy Policy</span>
+          </a>
+          <a class="nav-link" href="../support/">
+            <span data-lang="vi">Hỗ trợ</span>
+            <span data-lang="en">Support</span>
+          </a>
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
+            <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+          </div>
+        </div>
+      </div>
+
+      <div data-lang="vi">
+        <div class="eyebrow">TIÊU CHUẨN AN TOÀN TRẺ EM · CHILD SAFETY STANDARDS</div>
+        <h1>Không khoan nhượng đối với hành vi<br>xâm hại và bóc lột trẻ em.</h1>
+        <p class="hero-meta">Ứng dụng <strong>UsDays</strong> (Android &amp; iOS) · Nhà phát triển: <strong>tudlt</strong> · Cập nhật: <strong>22/12/2026</strong></p>
+      </div>
+
+      <div data-lang="en">
+        <div class="eyebrow">CHILD SAFETY STANDARDS</div>
+        <h1>Zero tolerance for child sexual<br>abuse and exploitation.</h1>
+        <p class="hero-meta">Application: <strong>UsDays</strong> (Android &amp; iOS) · Developer: <strong>tudlt</strong> · Last Updated: <strong>December 22, 2026</strong></p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- VIETNAMESE CONTENT -->
+    <div data-lang="vi">
+      <div class="summary-card">
+        <strong>Cam kết Không khoan nhượng (Zero-Tolerance Policy)</strong>
+        <p>Ứng dụng <strong>UsDays</strong> (phát triển bởi <strong>tudlt</strong>) áp dụng chính sách <strong>không khoan nhượng tuyệt đối</strong> đối với mọi hành vi xâm hại và bóc lột tình dục trẻ em (<strong>CSAE — Child Sexual Abuse and Exploitation</strong>) cũng như tài liệu xâm hại tình dục trẻ em (<strong>CSAM — Child Sexual Abuse Material</strong>).</p>
+      </div>
+
+      <section>
+        <h2>1. Nội dung và hành vi bị nghiêm cấm</h2>
+        <p>UsDays nghiêm cấm tuyệt đối việc sử dụng ứng dụng hoặc bất kỳ dịch vụ liên quan nào để thực hiện các hành vi sau:</p>
+        <ul>
+          <li>Tạo, tải lên, lưu trữ, chia sẻ, phát tán hoặc tàng trữ tài liệu xâm hại tình dục trẻ em (<strong>CSAM</strong>) dưới mọi hình thức (hình ảnh, văn bản, ghi chú hoặc nội dung số khác).</li>
+          <li>Mọi hành vi xâm hại hoặc bóc lột tình dục trẻ em (<strong>CSAE</strong>), bao gồm dụ dỗ trẻ vị thành niên (grooming), tống tiền tình dục (sextortion), buôn bán trẻ em, tình dục hóa trẻ vị thành niên hoặc bất kỳ hành vi nào gây nguy hại đến sự an toàn của trẻ em.</li>
+          <li>Sử dụng ứng dụng cho người dưới độ tuổi quy định hoặc lôi kéo, tiếp cận bất hợp pháp người chưa thành niên.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. Kiến trúc riêng tư &amp; Giới hạn độ tuổi của UsDays</h2>
+        <ul>
+          <li><strong>Không có mạng xã hội công khai hay chat ẩn danh:</strong> UsDays là sổ tay đếm ngày kỷ niệm và lưu giữ album ảnh Polaroid cá nhân, lưu trữ cục bộ trên thiết bị (local-first). Ứng dụng không có bảng tin công khai (public feed), không có tính năng tìm kiếm người lạ, không có phòng trò chuyện ngẫu nhiên hay nhắn tin ẩn danh.</li>
+          <li><strong>Giới hạn độ tuổi:</strong> UsDays không dành cho trẻ em. Tiêu chuẩn an toàn trẻ em này áp dụng xuyên suốt cho toàn bộ ứng dụng hiện tại cũng như mọi tính năng đồng bộ hoặc chia sẻ tùy chọn trong tương lai.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Cơ chế Báo cáo &amp; Phản hồi vi phạm</h2>
+        <p>Chúng tôi cung cấp kênh tiếp nhận phản hồi và báo cáo trực tiếp cho người dùng cũng như cộng đồng. Nếu bạn phát hiện bất kỳ nội dung, hành vi đáng ngờ hoặc vi phạm nào liên quan đến an toàn trẻ em (CSAE / CSAM), vui lòng báo cáo ngay cho chúng tôi thông qua mục Hỗ trợ hoặc gửi email trực tiếp:</p>
+        <p><a class="cta-btn" href="mailto:tudlt3108@gmail.com?subject=UsDays%20Child%20Safety%20Report">Báo cáo vi phạm An toàn Trẻ em</a></p>
+      </section>
+
+      <section>
+        <h2>4. Quy trình xử lý CSAM &amp; Tuân thủ pháp luật</h2>
+        <p>Khi nhận được báo cáo hoặc phát hiện thực tế bất kỳ nội dung CSAM hay hành vi CSAE nào liên quan đến dịch vụ của UsDays, chúng tôi thực hiện ngay lập tức các biện pháp sau:</p>
+        <ul>
+          <li>Gỡ bỏ và chặn truy cập ngay lập tức đối với nội dung vi phạm trên mọi hệ thống thuộc quyền quản lý của chúng tôi, đồng thời chấm dứt vĩnh viễn quyền truy cập hoặc tài khoản vi phạm.</li>
+          <li>Lưu giữ bằng chứng kỹ thuật cần thiết theo đúng quy định pháp luật để phục vụ điều tra.</li>
+          <li>Báo cáo các trường hợp CSAM/CSAE được xác nhận tới <strong>Trung tâm Quốc gia về Trẻ em Mất tích và Bị bóc lột (NCMEC — National Center for Missing &amp; Exploited Children)</strong> qua hệ thống CyberTipline và/hoặc cơ quan thực thi pháp luật có thẩm quyền theo đúng quy định của pháp luật về bảo vệ trẻ em.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Đầu mối Liên hệ Chuyên trách về An toàn Trẻ em</h2>
+        <p>Đầu mối được chỉ định để tiếp nhận và xử lý khẩn cấp mọi thông báo từ Google Play, cơ quan chức năng và người dùng liên quan đến chính sách An toàn Trẻ em (CSAE / CSAM):</p>
+        <div class="contact-box">
+          <div><strong>Ứng dụng:</strong> UsDays</div>
+          <div><strong>Nhà phát triển:</strong> tudlt</div>
+          <div><strong>Đầu mối An toàn Trẻ em (Child Safety Point of Contact):</strong> <a href="mailto:tudlt3108@gmail.com">tudlt3108@gmail.com</a></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ENGLISH CONTENT -->
+    <div data-lang="en">
+      <div class="summary-card">
+        <strong>Zero-Tolerance Commitment</strong>
+        <p><strong>UsDays</strong> (developed by <strong>tudlt</strong>) enforces a strict <strong>zero-tolerance policy</strong> against <strong>Child Sexual Abuse and Exploitation (CSAE)</strong> and <strong>Child Sexual Abuse Material (CSAM)</strong> in full compliance with Google Play’s Child Safety Standards Policy and applicable child protection laws.</p>
+      </div>
+
+      <section>
+        <h2>1. Prohibited Content &amp; Conduct</h2>
+        <p>UsDays strictly prohibits the use of our application or any associated services for any form of child exploitation or abuse, including:</p>
+        <ul>
+          <li>Creating, uploading, storing, sharing, transmitting, or possessing <strong>Child Sexual Abuse Material (CSAM)</strong> in any format (photos, text, captions, notes, or any digital media).</li>
+          <li>Engaging in any form of <strong>Child Sexual Abuse and Exploitation (CSAE)</strong>, including child grooming, sextortion, child trafficking, sexualization of minors, or any conduct that endangers, harms, or exploits children.</li>
+          <li>Any attempt to use the app to solicit, target, or exploit minors.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. Product Design &amp; Age Restrictions</h2>
+        <ul>
+          <li><strong>Private, Local-First Architecture:</strong> UsDays is a private couple anniversary counter and Polaroid memory journal stored locally on the user’s device. UsDays does not offer public user feeds, stranger discovery, public profiles, or anonymous/random chat features.</li>
+          <li><strong>Age Restriction:</strong> UsDays is not directed to children. These Child Safety Standards apply across the entire application today and to any optional cloud backup or partner-sync features introduced in future updates.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. User Feedback &amp; Reporting Mechanism</h2>
+        <p>We maintain a direct reporting mechanism for users and third parties to report safety concerns, inappropriate behavior, or suspected CSAE/CSAM violations. Reports can be submitted anytime via our in-app support/feedback link or directly by email and are reviewed with top priority:</p>
+        <p><a class="cta-btn" href="mailto:tudlt3108@gmail.com?subject=UsDays%20Child%20Safety%20Report">Report a Child Safety Concern</a></p>
+      </section>
+
+      <section>
+        <h2>4. Addressing CSAM &amp; Compliance with Child Safety Laws</h2>
+        <p>Upon obtaining actual knowledge of CSAM or confirmed CSAE activity involving any UsDays service, we take immediate enforcement action in compliance with applicable child safety laws:</p>
+        <ul>
+          <li>Immediately remove offending content from any developer-operated systems and permanently disable or terminate offending accounts or access.</li>
+          <li>Preserve relevant records and evidence strictly as required by applicable law to assist law enforcement investigations.</li>
+          <li>Report confirmed instances of CSAM/CSAE to the <strong>National Center for Missing &amp; Exploited Children (NCMEC)</strong> via the CyberTipline and/or relevant regional law enforcement and child protection authorities.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Designated Child Safety Point of Contact</h2>
+        <p>For inquiries from users, regulatory bodies, or urgent Child Safety Standards notifications from Google Play regarding CSAE/CSAM prevention and enforcement, please contact our designated Child Safety representative:</p>
+        <div class="contact-box">
+          <div><strong>App:</strong> UsDays</div>
+          <div><strong>Developer:</strong> tudlt</div>
+          <div><strong>Designated Child Safety Point of Contact:</strong> <a href="mailto:tudlt3108@gmail.com">tudlt3108@gmail.com</a></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 UsDays (tudlt). <a href="../privacy-policy/">Privacy Policy</a> &middot; <a href="./">Child Safety Standards</a> &middot; <a href="../support/">Support</a> &middot; <a href="mailto:tudlt3108@gmail.com">tudlt3108@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      if (history.replaceState) {
+        history.replaceState(null, '', '#' + lang);
+      }
+    }
+    (function initLang() {
+      var hash = (location.hash || '').replace('#', '').toLowerCase();
+      if (hash === 'en' || hash === 'vi') {
+        setLang(hash);
+      } else if (navigator.language && !navigator.language.toLowerCase().startsWith('vi')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
