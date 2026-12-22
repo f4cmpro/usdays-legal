@@ -1,7 +1,7 @@
 # Privacy Policy — UsDays (Chính sách Quyền riêng tư)
 
 **Effective Date / Hiệu lực từ:** December 21, 2026 (21/12/2026)  
-**App / Ứng dụng:** UsDays (`com.tudlt.usdays`) — Android & iOS  
+**App / Ứng dụng:** UsDays — Android & iOS  
 **Developer / Nhà phát triển:** tudlt  
 **Contact / Liên hệ:** [tudlt3108@gmail.com](mailto:tudlt3108@gmail.com)
 
