@@ -2,7 +2,7 @@
 
 **Effective Date / Hiệu lực từ:** December 22, 2026 (22/12/2026)  
 **App / Ứng dụng:** UsDays — Android & iOS  
-**Developer / Nhà phát triển:** tudlt  
+**Developer / Nhà phát triển:** TDLStudio  
 **Privacy, Support & Child Safety Contact / Liên hệ:** [tudlt3108@gmail.com](mailto:tudlt3108@gmail.com)
 
 ---
